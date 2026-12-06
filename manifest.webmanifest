@@ -1,0 +1,21 @@
+{
+  "name": "Egham Crossing",
+  "short_name": "Egham Crossing",
+  "description": "Estimates whether the barriers at Egham's Station Road and Vicarage Road level crossings are likely to be down at a chosen time of day, from the National Rail timetable.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#175c2c",
+  "theme_color": "#175c2c",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
